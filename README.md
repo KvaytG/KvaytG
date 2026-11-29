@@ -1,5 +1,12 @@
-# Привет 👋
+# Hello, I'm KvaytG 👋
 
-Я разработчик, которому нравится создавать небольшие, полезные инструменты на Python и Java.
+I'm a developer who enjoys building practical tools, libraries, and applications that solve everyday problems.
 
-Мой сайт: [kvaytg.ru](https://kvaytg.ru)
+### Technologies
+- **Languages:** Python, Java
+- **Areas of interest:** NLP, machine learning, automation, image processing, and application development
+
+### Links
+- 🌐 Website: [kvaytg.ru](https://kvaytg.ru)
+
+Thanks for stopping by!
